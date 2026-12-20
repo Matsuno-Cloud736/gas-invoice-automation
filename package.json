@@ -1,0 +1,10 @@
+{
+  "name": "gas-invoice-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "スプレッドシートの受注データから適格請求書 (PDF) を作成し、メールで送付する Google Apps Script",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "license": "MIT"
+}
