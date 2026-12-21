@@ -74,3 +74,7 @@ npm test
 ## 動作環境
 
 Google Apps Script (V8 ランタイム) / テストは Node.js 18 以上
+
+## ライセンス
+
+MIT License です。詳しくは [LICENSE](LICENSE) を参照してください。
